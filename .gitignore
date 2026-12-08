@@ -1,0 +1,7 @@
+# Rust build artifacts
+target/
+*.rs.bk
+
+# Local Windows build outputs
+*.exe
+*.pdb
